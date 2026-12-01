@@ -1,4 +1,7 @@
 import os
+import sys
+import subprocess
+subprocess.check_call([sys.executable, "-m", "pip", "install", "fastapi", "uvicorn", "httpx"])
 import httpx
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
